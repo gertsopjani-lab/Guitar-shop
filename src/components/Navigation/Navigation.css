@@ -1,0 +1,23 @@
+/* src/components/Navigation/Navigation.css */
+
+.navigation-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+.nav-btn {
+  padding: 6px 12px;
+  border-radius: 6px;
+  background: #FF6428;
+  color: #FFFFFF;
+  border: none;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-size: 14px;
+}
+
+.nav-btn:hover {
+  background: #FF8A5D;
+}

@@ -1,0 +1,467 @@
+/* ========================
+   Global Styles
+======================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #121212;
+  color: #FFFFFF;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+  transition: all 0.2s ease;
+}
+
+p, span {
+  color: #EBECEF;
+}
+
+/* ========================
+   Header
+======================== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 48px;
+  background-color: #3D3D46;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+.header-logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: #FF8A5D;
+}
+
+.header nav a {
+  margin-right: 28px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #FFFFFF;
+}
+
+.header nav a:hover {
+  color: #FF6428;
+}
+
+.header-icons img {
+  width: 28px;
+  height: 28px;
+  margin-left: 18px;
+}
+
+/* ========================
+   Footer
+======================== */
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 22px 0;
+  background-color: #3D3D46;
+  border-top: 1px solid #666666;
+}
+
+.lang-switcher button {
+  margin: 0 8px;
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #FFFFFF;
+  background: #FF6428;
+  border: 1px solid #FF6428;
+}
+
+.lang-switcher button.active {
+  background: linear-gradient(180deg, #FF8C60 0%, #FF5B1C 100%);
+  border: none;
+  box-shadow: 0 4px 12px rgba(255, 138, 93, 0.5);
+}
+
+/* ========================
+   Fade-In Animation
+======================== */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ========================
+   Brands Page
+======================== */
+.brands-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 24px;
+  padding: 50px;
+  background-color: #121212;
+  justify-items: center;
+}
+
+.brand-card {
+  background-color: #3D3D46;
+  border-radius: 16px;
+  padding: 18px;
+  text-align: center;
+  width: 160px;
+  border: 1px solid #666666;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  animation: fadeInUp 0.6s ease forwards;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.brand-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(255, 138, 93, 0.5);
+}
+
+.brand-card img {
+  width: 140px;
+  height: 60px;
+  object-fit: cover;
+  margin-bottom: 14px;
+  border-radius: 8px;
+  border: 1px solid #FFFFFF33;
+  padding: 2px;
+  background-color: #12121299;
+}
+
+.brand-card h2 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: #FFFFFF;
+  text-align: center;
+}
+
+.brand-card p {
+  font-size: 13px;
+  color: #EBECEF;
+  text-align: center;
+}
+
+/* ========================
+   Models Page
+======================== */
+.models-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 24px;
+  padding: 50px;
+  background-color: #121212;
+}
+
+.model-card {
+  background-color: #3D3D46;
+  border-radius: 16px;
+  padding: 18px;
+  text-align: center;
+
+  animation: fadeInUp 0.6s ease forwards;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.model-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(255, 138, 93, 0.5);
+}
+
+.model-card img {
+  width: 140px;
+  height: 100px;
+  object-fit: cover;
+  margin-bottom: 12px;
+}
+
+.model-card h2 {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: #FFFFFF;
+}
+
+.model-card p {
+  font-size: 13px;
+  color: #EBECEF;
+}
+
+.search-bar {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.search-bar input {
+  width: 320px;
+  max-width: 100%;
+  padding: 12px 16px;
+  border-radius: 10px 0 0 10px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: #121212;
+}
+
+.search-bar button {
+  padding: 12px 16px;
+  border-radius: 0 10px 10px 0;
+  border: none;
+  background: linear-gradient(180deg, #FF8C60 0%, #FF5B1C 100%);
+  color: #FFFFFF;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ========================
+   Guitar Details Page
+======================== */
+.guitar-details {
+  max-width: 880px;
+  margin: 60px auto;
+  padding: 0 32px;
+  background-color: #121212;
+}
+
+.guitar-details img {
+  width: 100%;
+  max-height: 380px;
+  object-fit: contain;
+  border-radius: 16px;
+  margin-bottom: 24px;
+}
+
+.guitar-details h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 14px;
+  color: #FFFFFF;
+}
+
+.guitar-details p {
+  font-size: 15px;
+  color: #EBECEF;
+  margin-bottom: 12px;
+}
+
+.guitar-details ul {
+  list-style: disc;
+  padding-left: 20px;
+  margin-top: 10px;
+  color: #FFFFFF;
+}
+
+.musicians-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.musician-card {
+  background-color: #3D3D46;
+  border-radius: 16px;
+  padding: 14px;
+  text-align: center;
+
+  animation: fadeInUp 0.6s ease forwards;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.musician-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(255, 138, 93, 0.5);
+}
+
+.musician-card img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 8px;
+}
+
+.musician-card p {
+  font-size: 13px;
+  color: #EBECEF;
+}
+
+/* ========================
+   Buttons
+======================== */
+.button {
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 14px;
+  font-weight: 600;
+  font-size: 14px;
+  text-align: center;
+  color: #FFFFFF;
+  background: linear-gradient(180deg, #FF8C60 0%, #FF5B1C 100%);
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(255, 138, 93, 0.6);
+}
+
+.button-small {
+  padding: 8px 16px;
+  font-size: 12px;
+  border-radius: 10px;
+}
+
+/* ========================
+   Responsive Adjustments
+======================== */
+@media (max-width: 1024px) {
+  .brands-container,
+  .models-container {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    padding: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .brands-container,
+  .models-container {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    padding: 20px;
+  }
+
+  .search-bar input {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    flex-direction: column;
+    padding: 16px;
+  }
+
+  .header nav {
+    margin-top: 8px;
+  }
+}
+/* Tabs */
+.tabs {
+  display: flex;
+  margin-top: 20px;
+}
+
+.tab-button {
+  padding: 10px 20px;
+  border-radius: 12px 12px 0 0;
+  border: none;
+  background-color: #3D3D46;
+  color: #FFFFFF;
+  font-weight: 600;
+  margin-right: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.tab-button.active {
+  background: linear-gradient(180deg, #FF8C60 0%, #FF5B1C 100%);
+  color: #FFFFFF;
+}
+
+.tab-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(255, 138, 93, 0.4);
+}
+
+.tab-content {
+  padding: 20px;
+  background-color: #121212;
+  border-radius: 0 0 16px 16px;
+  margin-top: -4px;
+}
+
+/* Musicians grid */
+.musicians-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.musician-card {
+  background-color: #3D3D46;
+  border-radius: 16px;
+  padding: 12px;
+  text-align: center;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.musician-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(255, 138, 93, 0.5);
+}
+
+.musician-card img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 8px;
+}
+
+.load-more-container {
+  text-align: center;
+  margin-top: 20px;
+}
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: #121212;
+  color: #FFFFFF;
+}
+
+.button {
+  padding: 10px 20px;
+  background: linear-gradient(180deg, #FF8C60 0%, #FF5B1C 100%);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(255, 138, 93, 0.4);
+}
+
+.button-small {
+  padding: 6px 12px;
+  font-size: 0.9rem;
+}

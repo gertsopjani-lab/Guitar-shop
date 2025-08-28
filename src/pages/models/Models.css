@@ -1,0 +1,157 @@
+.models-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+  padding: 40px;
+  background-color: #121212;
+}
+
+.model-card {
+  background-color: #3D3D46;
+  border-radius: 14px;
+  padding: 16px;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.model-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(255, 138, 93, 0.5);
+}
+
+.model-card img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.model-card h2 {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: #FFFFFF;
+}
+
+.model-card p {
+  font-size: 13px;
+  color: #EBECEF;
+}
+
+.search-bar {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.search-bar input {
+  width: 300px;
+  max-width: 100%;
+  padding: 10px 14px;
+  border-radius: 8px 0 0 8px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: #121212;
+}
+
+.search-bar button {
+  padding: 10px 14px;
+  border-radius: 0 8px 8px 0;
+  border: none;
+  background: linear-gradient(180deg, #FF8C60 0%, #FF5B1C 100%);
+  color: #FFFFFF;
+  font-weight: 600;
+  cursor: pointer;
+}
+.models-page .search-bar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.models-page input,
+.models-page select {
+  padding: 8px;
+  border-radius: 12px;
+  border: 1px solid #666666;
+  background-color: #12121299;
+  color: #FFFFFF;
+}
+
+.models-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 16px;
+}
+
+.model-card {
+  background-color: #3D3D46;
+  border-radius: 16px;
+  padding: 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.model-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(255, 138, 93, 0.5);
+}
+
+.model-card img {
+  width: 140px;
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 8px;
+}
+/* src/pages/Models/Models.css */
+
+.models-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+}
+
+.model-card {
+  width: 160px;
+  height: 140px;
+  border: 1px solid #FF6428;
+  border-radius: 12px;
+  background: #121212;
+  text-align: center;
+  padding: 10px;
+  transition: transform 0.2s ease;
+  cursor: pointer;
+}
+
+.model-card:hover {
+  transform: scale(1.05);
+}
+
+.model-card img {
+  width: 140px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.search-bar {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.button {
+  padding: 8px 16px;
+  background: #FF6428;
+  color: #FFFFFF;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.button:hover {
+  background: #FF8A5D;
+}

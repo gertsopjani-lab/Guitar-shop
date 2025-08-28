@@ -1,0 +1,51 @@
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 0;
+  background-color: #3D3D46;
+  border-top: 1px solid #666666;
+}
+
+.lang-switcher button {
+  margin: 0 6px;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #FFFFFF;
+  background: #FF6428;
+  border: 1px solid #FF6428;
+}
+
+.lang-switcher button.active {
+  background: linear-gradient(180deg, #FF8C60 0%, #FF5B1C 100%);
+  border: none;
+  box-shadow: 0 4px 12px rgba(255, 138, 93, 0.5);
+}
+/* src/components/Footer/Footer.css */
+
+footer {
+  background: #121212;
+  padding: 10px;
+  text-align: center;
+  border-top: 1px solid #666666;
+}
+
+footer button {
+  margin: 0 5px;
+  padding: 6px 12px;
+  background: #FF6428;
+  color: #FFFFFF;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+footer button:hover {
+  background: #FF8A5D;
+}
+
+footer button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}

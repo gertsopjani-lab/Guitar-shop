@@ -1,0 +1,121 @@
+.brands-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 20px;
+  padding: 40px;
+  background-color: #121212;
+  justify-items: center;
+}
+
+.brand-card {
+  background-color: #3D3D46;
+  border-radius: 14px;
+  padding: 16px;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+  width: 160px; /* slightly smaller to fit more cards on mobile */
+  border: 1px solid #666666;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.brand-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(255, 100, 40, 0.4);
+}
+
+.brand-card img {
+  width: 140px;       /* fixed width */
+  height: 60px;       /* fixed height */
+  object-fit: cover;  /* scale to fill dimensions */
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #FFFFFF33;
+  padding: 2px;
+  background-color: #12121299;
+}
+
+.brand-card h2 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: #FFFFFF;
+  text-align: center;
+}
+
+.brand-card p {
+  font-size: 13px;
+  color: #EBECEF;
+  text-align: center;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .brands-container {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 16px;
+    padding: 20px;
+  }
+  .brand-card {
+    width: 140px;
+  }
+}
+.brands-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.brand-card {
+  background-color: #3D3D46;
+  border-radius: 16px;
+  padding: 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.brand-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(255, 138, 93, 0.5);
+}
+
+.brand-card img {
+  width: 140px;
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 8px;
+}
+/* src/pages/Brands/Brands.css */
+
+.brands-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+}
+
+.brand-card {
+  width: 160px;
+  height: 140px;
+  border: 1px solid #FF6428;
+  border-radius: 12px;
+  background: #121212;
+  text-align: center;
+  padding: 10px;
+  transition: transform 0.2s ease;
+  cursor: pointer;
+}
+
+.brand-card:hover {
+  transform: scale(1.05);
+}
+
+.brand-card img {
+  width: 140px;
+  height: 60px;
+  object-fit: contain;
+}

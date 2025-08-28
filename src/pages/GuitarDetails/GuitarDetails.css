@@ -1,0 +1,187 @@
+.guitar-details {
+  padding: 20px;
+  background-color: #121212;
+  color: #FFFFFF;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.guitar-details img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.guitar-details h1 {
+  font-size: 2rem;
+  margin-bottom: 12px;
+  color: #FF8A5D;
+}
+
+.tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.tab-button {
+  padding: 10px 20px;
+  border-radius: 12px 12px 0 0;
+  border: none;
+  background-color: #3D3D46;
+  color: #FFFFFF;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.tab-button.active {
+  background: linear-gradient(180deg, #FF8C60 0%, #FF5B1C 100%);
+  color: #FFFFFF;
+}
+
+.tab-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(255, 138, 93, 0.4);
+}
+
+.tab-content {
+  padding: 20px;
+  background-color: #121212;
+  border-radius: 0 0 16px 16px;
+  margin-top: -4px;
+}
+
+.tab-content p {
+  margin: 6px 0;
+  font-size: 1rem;
+}
+
+.musicians-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.musician-card {
+  background-color: #3D3D46;
+  border-radius: 16px;
+  padding: 12px;
+  text-align: center;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.musician-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(255, 138, 93, 0.5);
+}
+
+.musician-card img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 8px;
+}
+
+.musician-card h4 {
+  margin: 6px 0 4px 0;
+  font-size: 1rem;
+  color: #FF8A5D;
+}
+
+.musician-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #EBECEF;
+}
+
+.load-more-container {
+  text-align: center;
+  margin-top: 20px;
+}
+/* src/pages/GuitarDetails/GuitarDetails.css */
+
+.guitar-details {
+  padding: 20px;
+  text-align: center;
+}
+
+.guitar-details img {
+  max-width: 300px;
+  max-height: 180px;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+
+.tab-button {
+  padding: 8px 16px;
+  background: #FF6428;
+  color: #FFFFFF;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.tab-button:hover {
+  background: #FF8A5D;
+}
+
+.tab-button.active {
+  background: linear-gradient(180deg, #FF8C60 0%, #FF5B1C 100%);
+}
+
+.tab-content {
+  text-align: left;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.musicians-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.musician-card {
+  width: 120px;
+  border: 1px solid #FF6428;
+  border-radius: 12px;
+  padding: 10px;
+  background: #121212;
+  text-align: center;
+}
+
+.musician-card img {
+  width: 100px;
+  height: 50px;
+  object-fit: cover;
+  margin-bottom: 5px;
+}
+
+.load-more-container {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.button-small {
+  padding: 6px 12px;
+  background: #FF6428;
+  color: #FFFFFF;
+  border-radius: 6px;
+}
+
+.button-small:hover {
+  background: #FF8A5D;
+}
